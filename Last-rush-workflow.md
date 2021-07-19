@@ -16,7 +16,9 @@ git stash pop
 
 2. Create a new branch from the `main` one by using this command:
 
-```bash git checkout -b fix/[insert a brief description here]```
+```bash
+git checkout -b fix/[insert a brief description here]
+```
 
 4. Make all neccesary changes in order to fix the problem.
 5. Push the branch to the remote repo.
